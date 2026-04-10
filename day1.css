@@ -1,0 +1,21 @@
+.문어 {
+   
+    color: chartreuse;
+}
+
+#글자 {
+   font-size: 50px; /* id를 가져올 때는 #를 씀*/
+    align-items: center;
+    justify-content: center;
+}
+
+body {
+    background-color: aqua;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+body div h1 {
+    color: black;
+    font-size: 200px;
+}
