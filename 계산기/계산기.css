@@ -44,3 +44,18 @@ button {
     font-weight: bold;
     cursor: pointer;   /*커서가 포인터로 바뀜*/
 }
+button:hover{
+    background-color: hsl(0, 0%, 40%);
+}
+button:active{
+    background-color: hsl(0, 0%, 50%);
+}
+.operate-btn{
+    background-color: hsl(35, 100%, 55%);
+}
+.operate-btn:hover{
+    background-color: hsl(35, 100%, 65%);
+}
+.operate-btn:active{
+    background-color: hsl(35, 100%, 75%);
+}
